@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Me A Pet!</title>
+    <script src = "lib/findMeAPet.js" defer></script>
+    <link rel = "stylesheet" href = "lib/style.css">
+</head>
+<body>
+    <h1>Find Me A Dog! by IndyHumane</h1>
+    <label>Please enter the minimum age (in years) for your dog!</label>
+    <input placeholder = "Enter age here..."></input>
+    <button onclick="showDogs(parseInt(document.querySelector('input').value))">I'm Feeling Doggy!</button>
+
+    <div class = "output"></div>
+</body>
+</html>
